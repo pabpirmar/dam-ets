@@ -10,7 +10,7 @@ IntelliJ IDEA, Git, GitHub, JDK y Markdown.
 
 ## Autor
 
-**Tu nombre y apellidos**.
+**Pablo Píriz Martín**.
 
 ## Índice
 - [Unidad 01 - Desarrollo de software y metodologías](unidad-01/)
